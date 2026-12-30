@@ -1,0 +1,488 @@
+{
+ "key": "46565152",
+ "stars": 3,
+ "contributions": 1303,
+ "repos": 32,
+ "followers": 22,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   28194130
+  ],
+  [
+   "Python",
+   321978
+  ],
+  [
+   "TypeScript",
+   175025
+  ],
+  [
+   "Java",
+   113404
+  ],
+  [
+   "CSS",
+   91884
+  ],
+  [
+   "HTML",
+   81583
+  ],
+  [
+   "C",
+   35739
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 27,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 30,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 12
+ },
+ "pins": [
+  {
+   "name": "B3-Multiagent-Analyst",
+   "url": "https://github.com/luccasena/B3-Multiagent-Analyst",
+   "text": "Um sistema multiagente desenvolvido com CrewAI, projetado para fornecer insights estratégicos sobre o mercado de ações da B3.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Diabetes-Forecast",
+   "url": "https://github.com/luccasena/Diabetes-Forecast",
+   "text": "Um projeto desenvolvido apartir do curso de extensão \"Ciência de Dados e Inteligência Artificial Generativa\" onde foi criado uma aplicação que auxilia endocrinologistas a diagnosticarem pacientes com Diabetes",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Data-Analysis-Stock",
+   "url": "https://github.com/luccasena/Data-Analysis-Stock",
+   "text": "A personal project with the purpose of analyze stock prices using Python, PowerBI and Figma.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Locadora-Veiculos",
+   "url": "https://github.com/luccasena/Locadora-Veiculos",
+   "text": "Este projeto, desenvolvido na disciplina Tópicos Especiais em TI – TypeScript Fullstack, tem como objetivo a construção de um sistema completo para gerenciamento de uma locadora de veículos.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "bookstore",
+   "url": "https://github.com/douglasmeneses/bookstore",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "FromScratchML",
+   "url": "https://github.com/luccasena/FromScratchML",
+   "text": "The repository was created with the aim of breaking down machine learning concepts from scratch to improve understanding.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Catalogo-Online-de-Cursos",
+   "url": "https://github.com/luccasena/Catalogo-Online-de-Cursos",
+   "text": "Aplicação que exibe cursos disponíveis e permite que usuários se inscrevam, recebendo confirmação por e-mail.",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Diabetes-Forecast",
+   "url": "https://github.com/luccasena/Diabetes-Forecast",
+   "text": "Um projeto desenvolvido apartir do curso de extensão \"Ciência de Dados e Inteligência Artificial Generativa\" onde foi criado uma aplicação que auxilia endocrinologistas a diagnosticarem pacientes com Diabetes",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "plataforma-de-telemedicina",
+   "url": "https://github.com/luccasena/plataforma-de-telemedicina",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "db-implementation-management",
+   "url": "https://github.com/luccasena/db-implementation-management",
+   "text": "Repositório criado para centralizar todas as atividades realizadas na disciplina de Implementação e Gerenciamento de Banco de dados",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "gs-scheduling-tasks",
+   "url": "https://github.com/luccasena/gs-scheduling-tasks",
+   "text": "Scheduling Tasks :: Learn how to schedule tasks with Spring.",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Calculadora-Energetica",
+   "url": "https://github.com/luccasena/Calculadora-Energetica",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Graph-Teory-Framework",
+   "url": "https://github.com/luccasena/Graph-Teory-Framework",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Santander-Dashboard-com-Excel",
+   "url": "https://github.com/luccasena/Santander-Dashboard-com-Excel",
+   "text": "Este repositório contém um projeto de Dashboard de Vendas no Excel, focado na organização, tratamento e visualização de dados financeiros de assinaturas do ecossistema Xbox.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Santander-ETL-com-Python",
+   "url": "https://github.com/luccasena/Santander-ETL-com-Python",
+   "text": "Este projeto foi desenvolvido como parte do Santander Dev Week 2025. O objetivo central é a construção de um pipeline ETL (Extract, Transform, Load) robusto, utilizando Python e Inteligência Artificial Generativa para automatizar a comunicação com clientes.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Processo-Seletivo-TAIL-2026.01",
+   "url": "https://github.com/luccasena/Processo-Seletivo-TAIL-2026.01",
+   "text": "Este repositório foi criado com o propósito de armazenar todas as questões feitas por mim no Processo Seletivo da  TAIL de 2026.01",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "To-Do-List",
+   "url": "https://github.com/luccasena/To-Do-List",
+   "text": "To-do List feito em Spring Boot e React, com o propósito de compreende como funciona uma aplicação web.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Locadora-Veiculos",
+   "url": "https://github.com/luccasena/Locadora-Veiculos",
+   "text": "Este projeto, desenvolvido na disciplina Tópicos Especiais em TI – TypeScript Fullstack, tem como objetivo a construção de um sistema completo para gerenciamento de uma locadora de veículos.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Forecasting-Apartment-Prices",
+   "url": "https://github.com/luccasena/Forecasting-Apartment-Prices",
+   "text": "Um projeto desenvolvido apartir do curso de extensão \"Ciência de Dados e Inteligência Artificial Generativa\" onde foi criado uma aplicação que auxilia corretor de imóveis a determinarem preço de apartamentos na cidade de João Pessoa.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Machine-Learning-com-Python",
+   "url": "https://github.com/luccasena/Machine-Learning-com-Python",
+   "text": "Repositório criado para organizar os materiais utilizados para o workshop de Introdução à Machine Learning com Python.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "CD-IA-Generativa-com-Agentes",
+   "url": "https://github.com/luccasena/CD-IA-Generativa-com-Agentes",
+   "text": "Repositório onde irei armazenar as atividades práticas feitas durante o curso de extensão ministrada pelo cientista de dados Ricardo Roberto",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "FromScratchML",
+   "url": "https://github.com/luccasena/FromScratchML",
+   "text": "The repository was created with the aim of breaking down machine learning concepts from scratch to improve understanding.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Servidor-Web",
+   "url": "https://github.com/luccasena/Servidor-Web",
+   "text": "Repositório criado para armazenar um servidor web simples para a disciplina de Redes de Computadores",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "B3-Multiagent-Analyst",
+   "url": "https://github.com/luccasena/B3-Multiagent-Analyst",
+   "text": "Um sistema multiagente desenvolvido com CrewAI, projetado para fornecer insights estratégicos sobre o mercado de ações da B3.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Arvores-Binaria",
+   "url": "https://github.com/luccasena/Arvores-Binaria",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "CS-Arena-Manager",
+   "url": "https://github.com/luccasena/CS-Arena-Manager",
+   "text": "Um sistema desenvolvido em linguagem Java que possui o objetivo de registrar partidas de Counter Strike 2",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Data-Analysis-Stock",
+   "url": "https://github.com/luccasena/Data-Analysis-Stock",
+   "text": "A personal project with the purpose of analyze stock prices using Python, PowerBI and Figma.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Rag-System",
+   "url": "https://github.com/luccasena/Rag-System",
+   "text": "Um sistema de consultas inteligentes desenvolvido para apoiar estudantes no estudo e na compreensão da disciplina de Organização e Arquitetura de Computadores.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Cadastramento-Alunos",
+   "url": "https://github.com/luccasena/Cadastramento-Alunos",
+   "text": "Software para auxiliar no cadastramento de alunos programado em Linguagem C. Desenvolvido a partir de um projeto na faculdade na disciplina Estrutura de Dados I.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Predicting-lung-cancer",
+   "url": "https://github.com/luccasena/Predicting-lung-cancer",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Ciencia-de-Dados-Faculdade",
+   "url": "https://github.com/luccasena/Ciencia-de-Dados-Faculdade",
+   "text": "Repositório que armazena todo o conhecimento visto em sala de aula na disciplina de Ciência de Dados 2025.01",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Fabrica-de-Software-Dados",
+   "url": "https://github.com/luccasena/Fabrica-de-Software-Dados",
+   "text": "Repositório que armazenar os desafios e todo conhecimento adquirido nas semanas de worshops do dia 20.02 até 28.02 da Fábrica de Software 2025.01",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Machine-Learning-Binary-Classification",
+   "url": "https://github.com/luccasena/Machine-Learning-Binary-Classification",
+   "text": "Nesse projeto, foi desenvolvido um modelo de Machine Learning capaz de prever se um registro ganha mais ou menos de US$ 50.000 por ano baseado em seus atributos.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Jogo-do-Nim",
+   "url": "https://github.com/luccasena/Jogo-do-Nim",
+   "text": "Jogo de Tabuleiro NIM desenvolvido em Python através do curso \"Introdução à Ciência da Computação com Python Parte 1\"",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Excel",
+   "url": "https://github.com/luccasena/Excel",
+   "text": "Neste repositório, estarei armazenando algumas planilhas feitas por mim com o objetivo de fixar e aprimorar os meus conhecimentos a respeito dessa ferramenta essencial para o mercado de trabalho.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Gerenciador-Veiculos",
+   "url": "https://github.com/luccasena/Gerenciador-Veiculos",
+   "text": "Software para uma locadora de veículos programado em Linguagem C. Desenvolvido a partir de um projeto na faculdade na disciplina de Técnicas e Desenvolvimento de Algoritmos",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "luccasena",
+   "url": "https://github.com/luccasena/luccasena",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Inteligencia-Artificial",
+   "url": "https://github.com/luccasena/Inteligencia-Artificial",
+   "text": "Documento que irá armazenar todo o meu conhecimento na área de Inteligência Artificial",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  }
+ ]
+}
