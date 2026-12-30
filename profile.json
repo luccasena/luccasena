@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "login": "luccasena",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "Software Engineer & AI Engineering",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Brazil"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python · Java"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Full Stack Developer"
+      },
+      {
+        "icon": "code",
+        "label": "AI Engineering"
+      },
+      {
+        "icon": "database",
+        "label": "Passionate about turning data into insights and real solutions"
+      },
+      {
+        "icon": "location_on",
+        "label": "My goal is to become an AI Specialist delivering data-driven solutions"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:java",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:c",
+            "label": "C"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          }
+        ]
+      },
+      {
+        "title": "AI / Machine Learning",
+        "items": [
+          {
+            "icon": "brand:anaconda",
+            "label": "Anaconda"
+          },
+          {
+            "icon": "brand:scikitlearn",
+            "label": "scikit-learn"
+          },
+          {
+            "icon": "brand:tensorflow",
+            "label": "TensorFlow"
+          },
+          {
+            "icon": "brand:opencv",
+            "label": "OpenCV"
+          }
+        ]
+      },
+      {
+        "title": "AI Agents & LLMs",
+        "items": [
+          {
+            "icon": "brand:modelcontextprotocol",
+            "label": "MCP TypeScript SDK"
+          },
+          {
+            "icon": "brand:crewai",
+            "label": "CrewAI"
+          },
+          {
+            "icon": "find_in_page",
+            "label": "RAG"
+          },
+          {
+            "icon": "network_intelligence",
+            "label": "LLMs"
+          }
+        ]
+      },
+      {
+        "title": "Back-end",
+        "items": [
+          {
+            "icon": "brand:springboot",
+            "label": "Spring Boot"
+          },
+          {
+            "icon": "brand:express",
+            "label": "Express.js"
+          }
+        ]
+      },
+      {
+        "title": "Front-end",
+        "items": [
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          }
+        ]
+      },
+      {
+        "title": "Databases",
+        "items": [
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:mongodb",
+            "label": "MongoDB"
+          },
+          {
+            "icon": "brand:redis",
+            "label": "Redis"
+          },
+          {
+            "icon": "scatter_plot",
+            "label": "pgvector"
+          }
+        ]
+      },
+      {
+        "title": "Cloud & DevOps",
+        "items": [
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercel"
+          },
+          {
+            "icon": "brand:railway",
+            "label": "Railway"
+          }
+        ]
+      },
+      {
+        "title": "Data & Business Intelligence",
+        "items": [
+          {
+            "icon": "brand:powerbi",
+            "label": "Microsoft Power BI"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:visualstudiocode",
+            "label": "Visual Studio Code"
+          },
+          {
+            "icon": "brand:intellijidea",
+            "label": "IntelliJ IDEA"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "B3-Multiagent-Analyst",
+      "Locadora-Veiculos",
+      "Forecasting-Apartment-Prices",
+      "Diabetes-Forecast",
+      "Data-Analysis-Stock"
+    ],
+    "overrides": {
+      "Locadora-Veiculos": {
+        "icon": "code"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/luccasenab/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/754177812923154553"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:luccasena22@gmail.com"
+      },
+      {
+        "icon": "brand:gitlab",
+        "url": "https://gitlab.com/luccasena"
+      },
+      {
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/lucca-sena"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
